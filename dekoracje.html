@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dekoracje okolicznościowe | Kwiaciarnia Magia Krzeszyce</title>
+<meta name="description" content="Ścianki balonowe i dekoracje sal na 18-stki, 50-tki i jubileusze. Realizacje w Zajeździe u Lusi i Chrobrym Zajeździe w Torzymiu.">
+<link rel="icon" href="img/logo_kwiaciarnia_magia.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="img/logo_kwiaciarnia_magia.png" alt="" width="44" height="44"><span>Kwiaciarnia Magia</span></a>
+  <nav><a href="index.html">Start</a><a href="bukiety.html">Bukiety</a><a href="cmentarz.html">Cmentarz</a><a href="dekoracje.html" class="on">Dekoracje</a><a href="galeria.html">Galeria</a><a href="kontakt.html">Kontakt</a></nav>
+  <a class="btn small" href="tel:+48665375679">665 375 679</a>
+</header>
+<main>
+<section class="pagehead"><span class="script">Dekoracje z magią</span><h1>Dekoracje okolicznościowe</h1><p class="lead" style="margin-inline:auto">Ścianki balonowe i dekoracje sal na 18-stki, 50-tki i jubileusze – wykonujemy na miejscu, w kolorach, które sobie wymarzysz.</p></section><section class="wrap two">
+  <div>
+    <h2>Zaufali nam</h2>
+    <p>Nasze „Zwinne Pszczółki” dekorowały sale m.in.:</p>
+    <ul class="places"><li>Zajazd u Lusi</li><li>Chrobry Zajazd, Torzym</li></ul>
+    <p>Przykładowe kolorystyki: czerń / granat / srebro, czerwień / złoto / krem – lub zupełnie własne.</p>
+    <blockquote>„Magia w pełnym słowa tego znaczeniu”<cite>– komentarz klientki na Facebooku</cite></blockquote>
+    <blockquote>„Ścianka i sala – fantastyczne”<cite>– komentarz klienta na Facebooku</cite></blockquote>
+  </div>
+  <div><h2>Rezerwacja terminu</h2>
+  <form class="form" data-subject="Rezerwacja terminu dekoracji">
+    <label>Imię i nazwisko<input name="imie" required></label>
+    <label>Telefon<input name="tel" type="tel" required></label>
+    <label>Data uroczystości<input name="data" type="date" required></label>
+    <label>Miejsce (sala)<input name="miejsce"></label>
+    <label>Okazja i kolorystyka<textarea name="opis" rows="3" required></textarea></label>
+    <button class="btn" type="submit">Zapytaj o termin</button>
+    <span class="note">Demo: formularz otwiera wiadomość e-mail do kwiaciarni.</span>
+  </form></div>
+</section>
+<section class="alt"><div class="wrap"><h2>Galeria realizacji</h2><div class="cards"><div class="ph card" style="aspect-ratio:4/3">zdjęcia wkrótce</div><div class="ph card" style="aspect-ratio:4/3">zdjęcia wkrótce</div><div class="ph card" style="aspect-ratio:4/3">zdjęcia wkrótce</div></div></div></section>
+</main>
+<footer>
+  <div class="cols">
+    <div><h3>Kwiaciarnia Magia</h3><p>ul. Słoneczna 17, 66-435 Krzeszyce</p></div>
+    <div><h3>Kontakt</h3><p>Tel. <a href="tel:+48665375679">665 375 679</a><br><a href="mailto:kwiaciarniamagiakrzeszyce@gmail.com">kwiaciarniamagiakrzeszyce@gmail.com</a></p></div>
+    <div><h3>Opinie</h3><p>★★★★★ 100% poleca na Facebooku (5 opinii)</p></div>
+  </div>
+  <p class="copy">Strona demonstracyjna · #KwiaciarniaMagia #Krzeszyce</p>
+</footer>
+<script>
+document.querySelectorAll('form[data-subject]').forEach(f=>f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const L={};f.querySelectorAll('label').forEach(l=>{const c=l.querySelector('[name]');L[c.name]=l.firstChild.textContent.trim()});
+  const body=[...new FormData(f)].map(([k,v])=>(L[k]||k)+': '+v).join('\n');
+  location.href='mailto:kwiaciarniamagiakrzeszyce@gmail.com?subject='+encodeURIComponent(f.dataset.subject)+'&body='+encodeURIComponent(body);
+}));
+</script>
+</body></html>

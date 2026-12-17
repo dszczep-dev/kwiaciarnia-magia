@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt | Kwiaciarnia Magia Krzeszyce</title>
+<meta name="description" content="Kontakt z Kwiaciarnią Magia w Krzeszycach: ul. Słoneczna 17, tel. 665 375 679.">
+<link rel="icon" href="img/logo_kwiaciarnia_magia.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="img/logo_kwiaciarnia_magia.png" alt="" width="44" height="44"><span>Kwiaciarnia Magia</span></a>
+  <nav><a href="index.html">Start</a><a href="bukiety.html">Bukiety</a><a href="cmentarz.html">Cmentarz</a><a href="dekoracje.html">Dekoracje</a><a href="galeria.html">Galeria</a><a href="kontakt.html" class="on">Kontakt</a></nav>
+  <a class="btn small" href="tel:+48665375679">665 375 679</a>
+</header>
+<main>
+<section class="pagehead"><span class="script">Zapraszamy</span><h1>Kontakt</h1><p class="lead" style="margin-inline:auto">Zadzwoń, napisz lub wpadnij do nas.</p></section><section class="wrap two">
+  <div>
+    <h2>Kwiaciarnia Magia</h2>
+    <p>ul. Słoneczna 17, 66-435 Krzeszyce</p>
+    <p>Tel. <a href="tel:+48665375679">665 375 679</a><br>E-mail: <a href="mailto:kwiaciarniamagiakrzeszyce@gmail.com">kwiaciarniamagiakrzeszyce@gmail.com</a></p>
+    <p>Facebook: „Kwiaciarnia Magia – Krzeszyce”</p>
+    <div class="badge"><b>100%</b><div><span class="stars">★★★★★</span><br>poleca · 5 opinii</div></div>
+  </div>
+  <div><h2>Napisz do nas</h2>
+  <form class="form" data-subject="Wiadomość ze strony">
+    <label>Imię<input name="imie" required></label>
+    <label>Telefon lub e-mail<input name="kontakt" required></label>
+    <label>Wiadomość<textarea name="opis" rows="4" required></textarea></label>
+    <button class="btn" type="submit">Wyślij</button>
+  </form></div>
+</section>
+</main>
+<footer>
+  <div class="cols">
+    <div><h3>Kwiaciarnia Magia</h3><p>ul. Słoneczna 17, 66-435 Krzeszyce</p></div>
+    <div><h3>Kontakt</h3><p>Tel. <a href="tel:+48665375679">665 375 679</a><br><a href="mailto:kwiaciarniamagiakrzeszyce@gmail.com">kwiaciarniamagiakrzeszyce@gmail.com</a></p></div>
+    <div><h3>Opinie</h3><p>★★★★★ 100% poleca na Facebooku (5 opinii)</p></div>
+  </div>
+  <p class="copy">Strona demonstracyjna · #KwiaciarniaMagia #Krzeszyce</p>
+</footer>
+<script>
+document.querySelectorAll('form[data-subject]').forEach(f=>f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const L={};f.querySelectorAll('label').forEach(l=>{const c=l.querySelector('[name]');L[c.name]=l.firstChild.textContent.trim()});
+  const body=[...new FormData(f)].map(([k,v])=>(L[k]||k)+': '+v).join('\n');
+  location.href='mailto:kwiaciarniamagiakrzeszyce@gmail.com?subject='+encodeURIComponent(f.dataset.subject)+'&body='+encodeURIComponent(body);
+}));
+</script>
+</body></html>

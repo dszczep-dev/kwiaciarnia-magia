@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stroiki i kompozycje na cmentarz | Kwiaciarnia Magia Krzeszyce</title>
+<meta name="description" content="Stroiki nagrobne i kompozycje na cmentarz z możliwością wysyłki. Kwiaciarnia Magia, Krzeszyce.">
+<link rel="icon" href="img/logo_kwiaciarnia_magia.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="img/logo_kwiaciarnia_magia.png" alt="" width="44" height="44"><span>Kwiaciarnia Magia</span></a>
+  <nav><a href="index.html">Start</a><a href="bukiety.html">Bukiety</a><a href="cmentarz.html" class="on">Cmentarz</a><a href="dekoracje.html">Dekoracje</a><a href="galeria.html">Galeria</a><a href="kontakt.html">Kontakt</a></nav>
+  <a class="btn small" href="tel:+48665375679">665 375 679</a>
+</header>
+<main>
+<section class="pagehead"><span class="script">Pamięć o bliskich</span><h1>Stroiki i kompozycje na cmentarz</h1><p class="lead" style="margin-inline:auto">Tworzymy je codziennie – nie tylko na Święto Zmarłych. Gdy nie możesz przyjechać, wyślemy zamówienie do Ciebie.</p></section><section class="wrap two">
+  <div><h2>Zamówienie</h2><p>Opisz, czego potrzebujesz – oddzwonimy, ustalimy szczegóły i wycenę.</p>
+  <form class="form" data-subject="Zamówienie stroika na cmentarz">
+    <label>Imię i nazwisko<input name="imie" required></label>
+    <label>Telefon<input name="tel" type="tel" required></label>
+    <label>Opis kompozycji (rodzaj, kolory, wielkość)<textarea name="opis" rows="3" required></textarea></label>
+    <label>Odbiór czy wysyłka?<select name="dostawa"><option>Odbiór osobisty</option><option>Wysyłka</option></select></label>
+    <label>Adres do wysyłki (jeśli dotyczy)<input name="adres"></label>
+    <button class="btn" type="submit">Wyślij zamówienie</button>
+    <span class="note">Demo: formularz otwiera wiadomość e-mail do kwiaciarni. Zamówić można też telefonicznie lub przez Messengera.</span>
+  </form></div>
+  <div class="ph" style="aspect-ratio:3/4;border-radius:200px 200px 12px 12px;text-align:center">stroik nagrobny<br>(zdjęcie wkrótce)</div>
+</section>
+</main>
+<footer>
+  <div class="cols">
+    <div><h3>Kwiaciarnia Magia</h3><p>ul. Słoneczna 17, 66-435 Krzeszyce</p></div>
+    <div><h3>Kontakt</h3><p>Tel. <a href="tel:+48665375679">665 375 679</a><br><a href="mailto:kwiaciarniamagiakrzeszyce@gmail.com">kwiaciarniamagiakrzeszyce@gmail.com</a></p></div>
+    <div><h3>Opinie</h3><p>★★★★★ 100% poleca na Facebooku (5 opinii)</p></div>
+  </div>
+  <p class="copy">Strona demonstracyjna · #KwiaciarniaMagia #Krzeszyce</p>
+</footer>
+<script>
+document.querySelectorAll('form[data-subject]').forEach(f=>f.addEventListener('submit',e=>{
+  e.preventDefault();
+  const L={};f.querySelectorAll('label').forEach(l=>{const c=l.querySelector('[name]');L[c.name]=l.firstChild.textContent.trim()});
+  const body=[...new FormData(f)].map(([k,v])=>(L[k]||k)+': '+v).join('\n');
+  location.href='mailto:kwiaciarniamagiakrzeszyce@gmail.com?subject='+encodeURIComponent(f.dataset.subject)+'&body='+encodeURIComponent(body);
+}));
+</script>
+</body></html>

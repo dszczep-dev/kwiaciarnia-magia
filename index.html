@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bukiety, stroiki i dekoracje w Krzeszycach | Kwiaciarnia Magia Krzeszyce</title>
+<meta name="description" content="Kwiaciarnia Magia w Krzeszycach: bukiety na każdą okazję, stroiki na cmentarz z wysyłką, dekoracje i ścianki balonowe.">
+<link rel="icon" href="img/logo_kwiaciarnia_magia.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html"><img src="img/logo_kwiaciarnia_magia.png" alt="" width="44" height="44"><span>Kwiaciarnia Magia</span></a>
+  <nav><a href="index.html" class="on">Start</a><a href="bukiety.html">Bukiety</a><a href="cmentarz.html">Cmentarz</a><a href="dekoracje.html">Dekoracje</a><a href="galeria.html">Galeria</a><a href="kontakt.html">Kontakt</a></nav>
+  <a class="btn small" href="tel:+48665375679">665 375 679</a>
+</header>
+<main>
+<section class="hero">
+  <div>
+    <img class="hero-logo" data-depth="16" src="img/logo_kwiaciarnia_magia.png" alt="" width="84" height="84">
+    <span class="script" data-depth="12">Kwiaty z duszą</span>
+    <h1 data-depth="8">Kwiaciarnia Magia</h1>
+    <p class="lead">Bukiety na co dzień i od święta, stroiki na cmentarz oraz dekoracje na Wasze najważniejsze uroczystości – prosto z Krzeszyc.</p>
+    <p><a class="btn" href="tel:+48665375679">Zadzwoń: 665 375 679</a> &nbsp; <a class="btn ghost" href="#oferta">Zobacz ofertę</a></p>
+    <div class="badge"><b>100%</b><div><span class="stars">★★★★★</span><br>klientów poleca nas · 5 opinii na Facebooku</div></div>
+  </div>
+  <img src="img/foto_04_bukiet_bordowy_elegancki.jpg" alt="Elegancki bukiet w bordowym papierze" class="hero-img">
+</section>
+<section id="oferta" class="wrap center">
+  <span class="script">Co dla Ciebie mamy</span><h2>Nasza oferta</h2>
+  <div class="cards" style="text-align:left">
+    <a class="card" href="bukiety.html"><img src="img/foto_01_bukiet_gozdziki_niebiesko_rozowy.jpg" alt="Bukiet goździków w niebiesko-różowych barwach" loading=lazy><div class="body"><h3>Bukiety i kompozycje</h3><p>Dzień Matki, Komunia, urodziny, rocznice – na co dzień i od święta.</p></div></a>
+    <a class="card" href="cmentarz.html"><img src="img/foto_03_kompozycja_hiacynty_tulipany.jpg" alt="Kompozycja z hiacyntów i tulipanów" loading=lazy><div class="body"><h3>Cmentarz</h3><p>Stroiki i kompozycje nagrobne, z możliwością wysyłki.</p></div></a>
+    <a class="card" href="dekoracje.html"><div class="ph">ścianki balonowe</div><div class="body"><h3>Dekoracje okolicznościowe</h3><p>18-stki, 50-tki, jubileusze – dekorujemy sale na miejscu.</p></div></a>
+  </div>
+</section>
+<section class="alt"><div class="wrap">
+  <div class="gift">
+    <div class="ph">lizak<br>bukiet</div>
+    <div><span class="script">Prezent z pomysłem</span><h2>Alkosłodki lizak</h2>
+    <p class="lead">Bukiet w formie lizaka – nietypowy upominek na urodziny, imieniny, wieczór panieński czy kawalerski.</p>
+    <a class="btn" href="kontakt.html">Zapytaj o lizak</a></div>
+  </div>
+</div></section>
+<section class="wrap center">
+  <span class="script">Z naszej pracowni</span><h2>Galeria</h2>
+  <div class="gallery" style="text-align:left"><img src="img/foto_05_bukiet_zielony_lososiowy.jpg" alt="Bukiet w zielonym i łososiowym papierze" loading=lazy><img src="img/foto_02_kompozycja_wielkanocna_koszyk.jpg" alt="Wielkanocna kompozycja w białym koszyku z zajączkiem" loading=lazy><img src="img/foto_03_kompozycja_hiacynty_tulipany.jpg" alt="Kompozycja z hiacyntów i tulipanów" loading=lazy></div>
+  <p><a class="btn ghost" href="galeria.html">Cała galeria</a></p>
+</section>
+</main>
+<footer>
+  <div class="cols">
+    <div><h3>Kwiaciarnia Magia</h3><p>ul. Słoneczna 17, 66-435 Krzeszyce</p></div>
+    <div><h3>Kontakt</h3><p>Tel. <a href="tel:+48665375679">665 375 679</a><br><a href="mailto:kwiaciarniamagiakrzeszyce@gmail.com">kwiaciarniamagiakrzeszyce@gmail.com</a></p></div>
+    <div><h3>Opinie</h3><p>★★★★★ 100% poleca na Facebooku (5 opinii)</p></div>
+  </div>
+  <p class="copy">Strona demonstracyjna · #KwiaciarniaMagia #Krzeszyce</p>
+</footer>
+<script>
+(function(){
+  var hero=document.querySelector('.hero');
+  if(!hero)return;
+  var mq=window.matchMedia('(min-width:801px) and (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference)');
+  var els=[].slice.call(hero.querySelectorAll('[data-depth]')),raf=0;
+  function reset(){cancelAnimationFrame(raf);els.forEach(function(e){e.style.transform=''})}
+  function move(ev){
+    var r=hero.getBoundingClientRect();
+    var x=(ev.clientX-r.left)/r.width-.5, y=(ev.clientY-r.top)/r.height-.5;
+    cancelAnimationFrame(raf);
+    raf=requestAnimationFrame(function(){
+      els.forEach(function(e){var d=+e.dataset.depth;
+        e.style.transform='translate3d('+(-x*d).toFixed(2)+'px,'+(-y*d).toFixed(2)+'px,0)'});
+    });
+  }
+  function on(){hero.addEventListener('mousemove',move);hero.addEventListener('mouseleave',reset)}
+  function off(){hero.removeEventListener('mousemove',move);hero.removeEventListener('mouseleave',reset);reset()}
+  function sync(){mq.matches?on():off()}
+  sync();
+  if(mq.addEventListener)mq.addEventListener('change',sync);else mq.addListener(sync);
+})();
+</script>
+</body></html>
